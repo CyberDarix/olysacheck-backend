@@ -1,0 +1,7 @@
+flask
+flask-cors
+flask-limiter
+requests
+pyjwt
+bcrypt
+gunicorn
